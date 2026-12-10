@@ -1,0 +1,6 @@
+# Local runtime database & secrets (do not commit)
+store.json
+*.tmp
+.env
+node_modules/
+*.zip
